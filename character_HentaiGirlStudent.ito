@@ -1,0 +1,42 @@
+[character]
+name="ヘンタイ女学生"
+author="幼兵OwO"
+contact="https://www.pixiv.net/users/57303565"
+strength="10"
+dexterity="10"
+perception="5"
+charisma="1"
+knowledge="5"
+luck="7"
+sprite_icon="char_HentaiGirlStudent\HentaiGirlStudent_icon.png"
+sprite_back="char_HentaiGirlStudent\HentaiGirlStudent_back.png"
+sprite_house="char_HentaiGirlStudent\HentaiGirlStudent_home.png"
+portrait_a="char_HentaiGirlStudent\HentaiGirlStudent_portrait_a.png"
+name_a="紅"
+portrait_b="char_HentaiGirlStudent\HentaiGirlStudent_portrait_a.png"
+name_b="同じ"
+sprite_chibi="char_HentaiGirlStudent\HentaiGirlStudent_chibi.png"
+menu_tag="巨乳ポニーテール"
+menu_desc="名前: ヘンタイ女学生#女/1X歳#幼いころから拡張の道に夢中な女の子。全身のあらゆる性器を拡張するため、彼女は古代の神々を探す旅に出た。#---#鍛え抜かれた肉体: ++STR & DEX#拡張、変形した性器: --CHA#快感への溺れ: [マゾヒスト] #拡張用おもちゃ: [野球のバット]"
+perkpack_a="[SPORTS STAR]"
+perkpack_b="[PUSHING YOURSELF]"
+
+[status]
+low_stamina="char_HentaiGirlStudent\HentaiGirlStudent_low_stamina.png"
+low_reason="char_HentaiGirlStudent\HentaiGirlStudent_low_reason.png"
+ritual_mask="char_HentaiGirlStudent\HentaiGirlStudent_ritual_mask.png"
+karukosa_mask="char_HentaiGirlStudent\HentaiGirlStudent_karukosa.png"
+crestfallen_mask="char_HentaiGirlStudent\HentaiGirlStudent_crestfallen.png"
+cursed_signs="char_HentaiGirlStudent\HentaiGirlStudent_cursed_signs.png"
+broken_nose="char_HentaiGirlStudent\HentaiGirlStudent_broken_nose.png"
+insmasu_look="char_HentaiGirlStudent\HentaiGirlStudent_insumasu.png"
+slit_mouth="char_HentaiGirlStudent\HentaiGirlStudent_slit_mouth.png"
+hunger="char_HentaiGirlStudent\HentaiGirlStudent_hunger.png"
+
+[starting_bonus]
+type_a="status"
+name_a="マゾヒスト"
+type_b="item"
+name_b="野球のバット"
+
+
