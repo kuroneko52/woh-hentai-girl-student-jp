@@ -35,8 +35,8 @@ hunger="char_HentaiGirlStudent\HentaiGirlStudent_hunger.png"
 
 [starting_bonus]
 type_a="status"
-name_a="マゾヒスト"
+name_a="マゾヒズム"
 type_b="item"
-name_b="野球のバット"
+name_b="野球バット"
 
 
